@@ -23,6 +23,7 @@ def fdate(d):
 def page(title, body, desc, path, og_img=None, extra_head=""):
     canon = SITE + "/" + (path if path != "index.html" else "")
     og = f'<meta property="og:image" content="{SITE}/{og_img}">' if og_img else ""
+    r = "/" if path == "404.html" else ""  # 404.html is served at any missing path: no relative links
     return f"""<!doctype html>
 <html lang="fr">
 <head>
@@ -37,14 +38,14 @@ def page(title, body, desc, path, og_img=None, extra_head=""):
 <meta property="og:url" content="{canon}">
 {og}
 <meta name="theme-color" content="#b5532f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%B2%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E%F0%9F%8D%B2%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="{r}style.css">
 {extra_head}
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="site-head"><div class="wrap">
-<a class="brand" href="./"><span class="kanji" aria-hidden="true">泉</span><span>Les recettes d’Izumi</span></a>
+<a class="brand" href="{r or './'}"><span class="kanji" aria-hidden="true">泉</span><span>Les recettes d’Izumi</span></a>
 </div></header>
 <main id="main">
 {body}
