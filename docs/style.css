@@ -78,6 +78,8 @@ h2{font-size:clamp(1.4rem,3vw,1.8rem)}
 .lb::backdrop{background:rgba(20,14,10,.85)}
 .lb img{max-width:96vw;max-height:90vh;border-radius:8px}
 .lb-close{position:fixed;top:12px;right:16px;font-size:2rem;line-height:1;background:rgba(0,0,0,.5);color:#fff;border:0;border-radius:50%;width:48px;height:48px;cursor:pointer}
+.site-foot p{margin:0 0 6px}
+.site-foot a{color:inherit}
 .site-foot{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:20px 0 34px}
 @media (max-width:760px){
  body{font-size:16px}
