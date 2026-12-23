@@ -24,8 +24,8 @@ CAT_LABELS = {
 }
 FOOT = {
     "fr": '<p>Recettes écrites en 2005 et 2006, remises en forme en 2026.</p>\n<p>Izumi, à Pau · <a href="mailto:contact@izutech.fr">M’écrire</a> · <a href="https://travels.izutech.fr/fr/">Nos voyages</a> · <a href="https://inspirations.izutech.fr/">Ce qui m’a aidé</a> · <a href="https://izutech.fr/">izutech.fr</a></p>',
-    "en": '<p>Recipes written in 2005 and 2006, tidied up in 2026.</p>\n<p>Izumi, in Pau · <a href="mailto:contact@izutech.fr">Write to me</a> · <a href="https://travels.izutech.fr/">Our travels</a> · <a href="https://inspirations.izutech.fr/en.html">What helped me</a> · <a href="https://izutech.fr/">izutech.fr</a></p>',
-    "ja": '<p>2005年と2006年に書いたレシピを、2026年に整理しました。</p>\n<p>Izumi（フランス・ポー在住） · <a href="mailto:contact@izutech.fr">メールを送る</a> · <a href="https://travels.izutech.fr/ja/">家族旅行</a> · <a href="https://inspirations.izutech.fr/ja.html">助けになったもの</a> · <a href="https://izutech.fr/">izutech.fr</a></p>',
+    "en": '<p>Recipes written in 2005 and 2006, tidied up in 2026.</p>\n<p>Izumi, in Pau · <a href="mailto:contact@izutech.fr">Write to me</a> · <a href="https://travels.izutech.fr/">Our travels</a> · <a href="https://inspirations.izutech.fr/en.html">What helped me</a> · <a href="https://izutech.fr/?lang=en">izutech.fr</a></p>',
+    "ja": '<p>2005年と2006年に書いたレシピを、2026年に整理しました。</p>\n<p>Izumi（フランス・ポー在住） · <a href="mailto:contact@izutech.fr">メールを送る</a> · <a href="https://travels.izutech.fr/ja/">家族旅行</a> · <a href="https://inspirations.izutech.fr/ja.html">助けになったもの</a> · <a href="https://izutech.fr/?lang=ja">izutech.fr</a></p>',
 }
 UI = {
     "site": {"fr": "Les recettes d’Izumi", "en": "Izumi’s recipes", "ja": "Izumiのレシピ"},
