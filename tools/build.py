@@ -51,7 +51,8 @@ def page(title, body, desc, path, og_img=None, extra_head=""):
 {body}
 </main>
 <footer class="site-foot"><div class="wrap">
-<p>Recettes de famille écrites en 2005 et 2006, remises en forme en 2026.</p>
+<p>Recettes écrites en 2005 et 2006, remises en forme en 2026.</p>
+<p>Izumi, à Pau · <a href="mailto:contact@izutech.fr">M’écrire</a> · <a href="https://travels.izutech.fr/fr/">Nos voyages</a> · <a href="https://inspirations.izutech.fr/">Ce qui m’a aidé</a> · <a href="https://izutech.fr/">izutech.fr</a></p>
 </div></footer>
 </body>
 </html>
@@ -77,12 +78,12 @@ def build():
     body = f"""
 <section class="hero"><div class="wrap">
 <h1>Les recettes d’Izumi</h1>
-<p class="lead">Mes recettes préférées : des plats de tous les jours, des gâteaux de famille et un menu de fête. Écrites en 2005 et 2006, remises au propre pour les cuisiner facilement.</p>
+<p class="lead">{len(RECIPES)} recettes que j’aime : des plats de tous les jours, des gâteaux de famille et un menu de fête. Je les ai écrites en 2005 et 2006, et remises au propre en 2026.</p>
 </div></section>
 <section class="wrap feature" aria-labelledby="menu-t">
 <div class="feature-img"><img src="{img(menu[0]['photo'])}" alt="Cœur de saumon mariné au gingembre" width="1024" height="768"></div>
 <div class="feature-text">
-<p class="kicker">Menu de fête · 14 février 2006</p>
+<p class="kicker">Menu de fête · publié le 14 février 2006</p>
 <h2 id="menu-t">Menu de la Saint-Valentin</h2>
 <ol class="menu-list">{menu_html}</ol>
 </div>
@@ -109,7 +110,7 @@ def build():
 }})();
 </script>"""
     with open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8") as f:
-        f.write(page("Les recettes d’Izumi", body, "Les recettes préférées d’Izumi : plats, desserts et un menu de fête, faciles à cuisiner.", "index.html", img(menu[0]["photo"])))
+        f.write(page("Les recettes d’Izumi : plats, gâteaux et menu de fête", body, "Les recettes préférées d’Izumi : plats de tous les jours, gâteaux de famille et un menu de fête, avec ingrédients et étapes.", "index.html", img(menu[0]["photo"])))
 
     for i, r in enumerate(RECIPES):
         prev_r, next_r = RECIPES[i - 1] if i else None, RECIPES[i + 1] if i + 1 < len(RECIPES) else None
@@ -120,8 +121,8 @@ def build():
         tip = f'<p class="tip"><strong>Conseil :</strong> {e(r["tip"])}</p>' if r.get("tip") else ""
         gal = ""
         if r["gallery"]:
-            figs = "".join(f'<li><a href="{img(u)}" class="zoom"><img src="{img(u)}" alt="Étape en photo {k + 1}" loading="lazy" decoding="async" width="1024" height="768"></a></li>' for k, u in enumerate(r["gallery"]))
-            gal = f'<section class="steps-gallery" aria-labelledby="g-t"><h2 id="g-t">En images</h2><ul>{figs}</ul></section>'
+            figs = "".join(f'<li><a href="{img(u)}" class="zoom"><img src="{img(u)}" alt="{e(r["title"])}, étape en photo {k + 1} sur {len(r["gallery"])}" loading="lazy" decoding="async" width="1024" height="768"></a></li>' for k, u in enumerate(r["gallery"]))
+            gal = f'<section class="steps-gallery" aria-labelledby="g-t"><h2 id="g-t">Étapes en photos</h2><ul>{figs}</ul></section>'
         nav = '<nav class="pn" aria-label="Autres recettes">' + \
             (f'<a href="{prev_r["slug"]}.html" rel="prev"><span>← Précédente</span>{e(prev_r["title"])}</a>' if prev_r else "<span></span>") + \
             (f'<a href="{next_r["slug"]}.html" rel="next" class="next"><span>Suivante →</span>{e(next_r["title"])}</a>' if next_r else "<span></span>") + "</nav>"
