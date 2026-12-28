@@ -1,4 +1,5 @@
 # Recettes copiées depuis izumirecipe.blogspot.com (2005-2006), légèrement remises en forme.
+# Les recettes datées de 2026 ont été ajoutées directement ici.
 P = "https://photos1.blogger.com/blogger/4678/1310/1600/"
 
 RECIPES = [
@@ -39,6 +40,27 @@ RECIPES = [
         "Bien mélanger et verser dans des moules individuels.", "Cuire 13 minutes.", "Laisser reposer 2 minutes avant de démouler.",
         "Servir avec le coulis de passion et la gelée de rose."],
       tip="Servir avec un verre de banyuls rouge.", gallery=[P+"PDRM1818.jpg", P+"PDRM1820.jpg"]),
+ dict(slug="crepes", title="Crêpes",
+      date="2026-12-28", cat="Desserts", serves="Environ 8 crêpes", time="30 min + repos", photo=None,
+      ingredients=["1 tasse (125 g) de farine", "1 œuf", "1 cuillère à soupe d’huile",
+        "1 ¼ à 1 ½ tasse (300 à 350 ml) de lait"],
+      steps=["Mettre la farine dans un saladier, faire un puits et y mettre l’œuf et l’huile.",
+        "Verser le lait petit à petit en fouettant, jusqu’à obtenir une pâte lisse et fluide. Commencer avec 1 ¼ tasse et compléter si la pâte est trop épaisse.",
+        "Laisser reposer 30 minutes au réfrigérateur, si possible.",
+        "Verser une petite louche de pâte dans une poêle chaude légèrement huilée et l’étaler en tournant la poêle.",
+        "Cuire environ 1 minute, jusqu’à ce que les bords se décollent, puis retourner et cuire encore 30 secondes."],
+      tip=None, gallery=[]),
+ dict(slug="muffins-banane-chocolat", title="Muffins à la banane et aux pépites de chocolat",
+      date="2026-12-28", cat="Desserts", serves="Environ 12 muffins", time="30 min", photo=None,
+      ingredients=["1 ½ tasse (190 g) de farine", "1 cuillère à café de bicarbonate de soude", "¾ de tasse (150 g) de sucre",
+        "¼ de cuillère à café de sel", "Pépites de chocolat, selon l’envie", "5 cuillères à soupe (75 ml) d’huile",
+        "1 cuillère à soupe de vinaigre blanc", "1 cuillère à café d’extrait de vanille", "2 bananes écrasées", "¾ de tasse (180 ml) d’eau"],
+      steps=["Préchauffer le four à 175 °C / 350 °F (th. 6).",
+        "Mélanger dans un saladier la farine, le bicarbonate, le sucre, le sel et les pépites de chocolat.",
+        "Creuser 3 trous dans ce mélange : verser l’huile dans le premier, le vinaigre dans le deuxième et la vanille dans le troisième.",
+        "Verser les bananes écrasées et l’eau par-dessus, puis mélanger juste assez pour qu’il n’y ait plus de farine sèche.",
+        "Répartir dans des moules à muffins et cuire 15 à 20 minutes."],
+      tip="Cette recette se fait sans œuf.", gallery=[]),
  dict(slug="salade-de-pommes-de-terre", title="Salade de pommes de terre",
       date="2005-09-18", cat="Entrées", serves="4 personnes", time="40 min", photo=None,
       ingredients=["4 pommes de terre", "2 œufs", "3 tomates", "1 concombre", "1 pomme (facultatif)",
