@@ -23,9 +23,9 @@ CAT_LABELS = {
     "ja": {"Entrées": ("前菜", "前菜"), "Plats": ("メイン", "メイン"), "Accompagnements": ("副菜", "副菜"), "Desserts": ("デザート", "デザート")},
 }
 FOOT = {
-    "fr": '<p>Recettes écrites en 2005 et 2006, remises en forme en 2026.</p>\n<p>Izumi, à Pau · <a href="mailto:contact@izutech.fr">M’écrire</a> · <a href="https://travels.izutech.fr/fr/">Nos voyages</a> · <a href="https://inspirations.izutech.fr/">Ce qui m’a aidé</a> · <a href="https://izutech.fr/">izutech.fr</a></p>',
-    "en": '<p>Recipes written in 2005 and 2006, tidied up in 2026.</p>\n<p>Izumi, in Pau · <a href="mailto:contact@izutech.fr">Write to me</a> · <a href="https://travels.izutech.fr/">Our travels</a> · <a href="https://inspirations.izutech.fr/en.html">What helped me</a> · <a href="https://izutech.fr/?lang=en">izutech.fr</a></p>',
-    "ja": '<p>2005年と2006年に書いたレシピを、2026年に整理しました。</p>\n<p>Izumi（フランス・ポー在住） · <a href="mailto:contact@izutech.fr">メールを送る</a> · <a href="https://travels.izutech.fr/ja/">家族旅行</a> · <a href="https://inspirations.izutech.fr/ja.html">助けになったもの</a> · <a href="https://izutech.fr/?lang=ja">izutech.fr</a></p>',
+    "fr": '<p>Recettes écrites depuis 2005, remises en forme en 2026.</p>\n<p>Izumi, à Pau · <a href="mailto:contact@izutech.fr">M’écrire</a> · <a href="https://travels.izutech.fr/fr/">Nos voyages</a> · <a href="https://inspirations.izutech.fr/">Ce qui m’a aidé</a> · <a href="https://izutech.fr/">izutech.fr</a></p>',
+    "en": '<p>Recipes written since 2005, tidied up in 2026.</p>\n<p>Izumi, in Pau · <a href="mailto:contact@izutech.fr">Write to me</a> · <a href="https://travels.izutech.fr/">Our travels</a> · <a href="https://inspirations.izutech.fr/en.html">What helped me</a> · <a href="https://izutech.fr/?lang=en">izutech.fr</a></p>',
+    "ja": '<p>2005年から書いてきたレシピを、2026年に整理しました。</p>\n<p>Izumi（フランス・ポー在住） · <a href="mailto:contact@izutech.fr">メールを送る</a> · <a href="https://travels.izutech.fr/ja/">家族旅行</a> · <a href="https://inspirations.izutech.fr/ja.html">助けになったもの</a> · <a href="https://izutech.fr/?lang=ja">izutech.fr</a></p>',
 }
 UI = {
     "site": {"fr": "Les recettes d’Izumi", "en": "Izumi’s recipes", "ja": "Izumiのレシピ"},
@@ -35,9 +35,9 @@ UI = {
     "home_desc": {"fr": "Les recettes préférées d’Izumi : plats de tous les jours, gâteaux de famille et un menu de fête, avec ingrédients et étapes.",
                   "en": "Izumi’s favourite recipes: everyday dishes, family cakes and a festive menu, with ingredients and steps.",
                   "ja": "Izumiのお気に入りレシピ。普段の料理、家族のケーキ、特別な日のメニューを、材料と作り方つきで紹介します。"},
-    "lead": {"fr": "{n} recettes que j’aime : des plats de tous les jours, des gâteaux de famille et un menu de fête. Je les ai écrites en 2005 et 2006, et remises au propre en 2026.",
-             "en": "{n} recipes I love: everyday dishes, family cakes and a festive menu. I wrote them in 2005 and 2006, and tidied them up in 2026.",
-             "ja": "私の好きなレシピを{n}品集めました。普段の料理、家族のケーキ、そして特別な日のメニューです。2005年と2006年に書いたものを、2026年に整理しました。"},
+    "lead": {"fr": "{n} recettes que j’aime : des plats de tous les jours, des gâteaux de famille et un menu de fête. J’ai écrit la plupart en 2005 et 2006, je les ai remises au propre en 2026 et j’en ajoute de nouvelles.",
+             "en": "{n} recipes I love: everyday dishes, family cakes and a festive menu. I wrote most of them in 2005 and 2006, tidied them up in 2026, and add new ones.",
+             "ja": "私の好きなレシピを{n}品集めました。普段の料理、家族のケーキ、そして特別な日のメニューです。ほとんどは2005年と2006年に書いたもので、2026年に整理し、新しいレシピも加えています。"},
     "menu_kicker": {"fr": "Menu de fête · publié le 14 février 2006", "en": "Festive menu · published 14 February 2006", "ja": "特別な日のメニュー · 2006年2月14日公開"},
     "menu_title": {"fr": "Menu de la Saint-Valentin", "en": "Valentine’s Day menu", "ja": "バレンタインのメニュー"},
     "all": {"fr": "Toutes les recettes", "en": "All the recipes", "ja": "すべてのレシピ"},
